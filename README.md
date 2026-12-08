@@ -11,7 +11,7 @@ Computer science student in Belgium. I learn by building things from scratch, mo
 
 ### Interested in
 
-Low-latency systems · markets · machine learning · chess · gym
+Low-latency systems · markets · machine learning · chess · gym · how things work
 
 ## Programmers I like
 
