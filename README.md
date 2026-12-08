@@ -1,4 +1,4 @@
-## Hi, I'm Ionut (nemo)
+## Hi, I'm Ionuț (nemo)
 
 Computer science student in Belgium. I learn by building things from scratch, mostly performance-critical software in C, C++ and Java.
 
