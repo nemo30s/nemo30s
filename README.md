@@ -12,3 +12,13 @@ Computer science student in Belgium. I learn by building things from scratch, mo
 ### Interested in
 
 Low-latency systems · markets · machine learning · chess · gym
+
+## Programmers I like
+
+- [Ian Dvorin](https://github.com/Magicalbat)
+- [Allen Webster (Mr. 4th)](https://mr4th.com/)
+- [Ryan Fleury](https://www.dgtlgrove.com/)
+- [Javidx9 (OneLoneCoder)](https://www.youtube.com/@javidx9)
+- [Sebastian Lague](https://www.youtube.com/@SebastianLague)
+- [jdh](https://www.youtube.com/@jdh)
+- [Fergus Griggs](https://www.youtube.com/@fbob987)
