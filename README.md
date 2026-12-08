@@ -22,3 +22,4 @@ Low-latency systems · markets · machine learning · chess · gym
 - [Sebastian Lague](https://www.youtube.com/@SebastianLague)
 - [jdh](https://www.youtube.com/@jdh)
 - [Fergus Griggs](https://www.youtube.com/@fbob987)
+- [Tsoding](https://www.youtube.com/@TsodingDaily)
